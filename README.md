@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:18243A,55:1B526B,100:2BB3B0&height=220&section=header&text=Muzamil%20Zaman&fontSize=46&fontColor=FFFFFF&fontAlignY=35&desc=AI%20Full-Stack%20Engineer%20%7C%20Building%20intelligent%20products%20end-to-end&descSize=16&descAlignY=58&animation=fadeIn" alt="Muzamil Zaman - AI Full-Stack Engineer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:18243A,55:1B526B,100:2BB3B0&height=230&section=header&text=Muzamil%20Zaman&fontSize=46&fontColor=FFFFFF&fontAlignY=32&desc=AI%20Full-Stack%20Engineer%20%7C%20Building%20intelligent%20products%20end-to-end&descSize=16&descAlignY=55&animation=fadeIn" alt="Muzamil Zaman - AI Full-Stack Engineer" />
 </p>
 
 <div align="center">
@@ -21,9 +21,17 @@
 &nbsp;
 <img src="https://img.shields.io/github/followers/muzamilzamann?style=for-the-badge&color=1B526B&labelColor=18243A" alt="GitHub followers" />
 
-</div>
+<br/><br/>
 
-<br/>
+<!-- Quick nav -->
+<a href="#-about-me"><img src="https://img.shields.io/badge/About-18243A?style=flat-square" /></a>
+<a href="#-experience"><img src="https://img.shields.io/badge/Experience-1B526B?style=flat-square" /></a>
+<a href="#-featured-project"><img src="https://img.shields.io/badge/Projects-2B9C9A?style=flat-square" /></a>
+<a href="#-toolkit"><img src="https://img.shields.io/badge/Toolkit-2BB3B0?style=flat-square" /></a>
+<a href="#-github-activity"><img src="https://img.shields.io/badge/Stats-1B526B?style=flat-square" /></a>
+<a href="#-lets-connect"><img src="https://img.shields.io/badge/Contact-18243A?style=flat-square" /></a>
+
+</div>
 
 <p align="center">
   <img src="https://img.shields.io/badge/LLM_Applications-18243A?style=flat-square&logo=openai&logoColor=white" alt="LLM Applications" />
@@ -32,7 +40,9 @@
   <img src="https://img.shields.io/badge/Mobile_Experiences-C79A2B?style=flat-square&logo=flutter&logoColor=white" alt="Mobile Experiences" />
 </p>
 
----
+<p align="center">
+  <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" alt="divider" />
+</p>
 
 ## 👋 About Me
 
@@ -58,13 +68,52 @@
   </tr>
 </table>
 
-<div align="center">
+<details>
+<summary><b>⚡ Fun facts about me</b></summary>
+<br/>
 
-🏆 Completed an **AI/ML Engineering internship** at **DevelopersHub Corporation** — earned the *Best Award* 🎖️
+- 🎥 Also building a Roman Urdu comedy-trivia YouTube channel called **"Dumb & Weird"**
+- 🐛 My favorite debugging session was untangling PATH issues across Windows, ADB, and uvicorn — all in one week
+- 🏆 Best Award recipient at my AI/ML internship
+- ☕ Powered by chai and stubbornness when a build won't pass
 
-</div>
+</details>
 
----
+<p align="center">
+  <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" alt="divider" />
+</p>
+
+## 🧭 Experience
+
+<table>
+<tr>
+<td width="90" align="center" valign="top">🎖️</td>
+<td valign="top">
+<b>AI/ML Engineering Intern</b> — DevelopersHub Corporation<br/>
+<sub>Best Award recipient</sub><br/>
+Worked on BERT-based news classification, a LangChain + ChromaDB RAG chatbot, and LLM-based support ticket auto-tagging.
+</td>
+</tr>
+<tr>
+<td align="center" valign="top">⚖️</td>
+<td valign="top">
+<b>Founder / Sole Developer</b> — CaseVision<br/>
+<sub>2025 – Present</sub><br/>
+AI-powered legal research platform for Pakistani law — Flutter + FastAPI + Gemini + OCR + RAG, now heading toward Play Store deployment.
+</td>
+</tr>
+<tr>
+<td align="center" valign="top">🎓</td>
+<td valign="top">
+<b>B.S. Software Engineering</b> — University of Lahore<br/>
+<sub>2023 – 2027</sub>
+</td>
+</tr>
+</table>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" alt="divider" />
+</p>
 
 ## 💼 Featured Project
 
@@ -87,8 +136,6 @@
     </td>
   </tr>
 </table>
-
----
 
 ## 🗂️ More Projects
 
@@ -131,7 +178,9 @@
   </tr>
 </table>
 
----
+<p align="center">
+  <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" alt="divider" />
+</p>
 
 ## 🧠 Toolkit
 
@@ -146,8 +195,6 @@
 | **Backend & Mobile** | FastAPI · Flutter · Firebase (Auth & Firestore) · MySQL |
 | **Tools** | Git · VS Code · Android Studio · GitHub Copilot |
 
----
-
 ## 🌱 Currently Learning & Exploring
 
 <p align="center">
@@ -156,7 +203,9 @@
   <img src="https://img.shields.io/badge/Play_Store_Deployment-2B9C9A?style=flat-square" />
 </p>
 
----
+<p align="center">
+  <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" alt="divider" />
+</p>
 
 ## 🏆 Trophies
 
@@ -186,16 +235,23 @@
 -->
 <!-- <div align="center"><img src="https://raw.githubusercontent.com/muzamilzamann/muzamilzamann/output/github-contribution-grid-snake.svg" alt="Snake animation" /></div> -->
 
----
+<p align="center">
+  <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" alt="divider" />
+</p>
 
 <div align="center">
 
-### 💬 Let's connect
+## 📬 Let's Connect
 
-I'm always up for talking AI, RAG pipelines, or full-stack builds — reach out on <a href="https://www.linkedin.com/in/muzamil-zaman-53789a285/">LinkedIn</a> or check out my <a href="https://muzamilzamann.github.io">portfolio</a>.
+<a href="https://www.linkedin.com/in/muzamil-zaman-53789a285/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://instagram.com/muzamil__zaman"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+<a href="mailto:your.email@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://muzamilzamann.github.io"><img src="https://img.shields.io/badge/Portfolio-18243A?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+
+<br/><br/>
 
 <i>Building at the intersection of AI and real-world problems, one project at a time.</i>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2BB3B0,55:1B526B,100:18243A&height=100&section=footer" />
 
-</div>#
+</div>
