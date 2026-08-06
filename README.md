@@ -97,9 +97,9 @@ Worked on BERT-based news classification, a LangChain + ChromaDB RAG chatbot, an
 <tr>
 <td align="center" valign="top">⚖️</td>
 <td valign="top">
-<b>Founder / Co-developer</b> — CaseVision<br/>
+<b>Project Lead</b> — CaseVision<br/>
 <sub>2025 – Present</sub><br/>
-AI-powered legal research platform for Pakistani law, developed with <a href="https://github.com/razaahmed1">Ahmed Raza</a> — Flutter + FastAPI + Gemini + OCR + RAG, now heading toward Play Store deployment.
+AI-powered legal research platform for Pakistani law, co-developed with <a href="https://github.com/razaahmed1">Ahmed Raza</a> — Flutter + FastAPI + Gemini + OCR + RAG, now heading toward Play Store deployment.
 </td>
 </tr>
 <tr>
