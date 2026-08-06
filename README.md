@@ -60,7 +60,7 @@
       <h3>📍 Right now</h3>
       <ul>
         <li>Software Engineering student at <b>University of Lahore</b> (2023 – 2027)</li>
-        <li>Building <b>CaseVision</b>, an AI legal research platform for Pakistani law</li>
+        <li>Building <b>CaseVision</b> with <a href="https://github.com/razaahmed1">Ahmed Raza</a>, an AI legal research platform for Pakistani law</li>
         <li>Based in Lahore, Pakistan 🇵🇰</li>
         <li>Ask me about LLMs, RAG pipelines, FastAPI, or Flutter</li>
       </ul>
@@ -97,9 +97,9 @@ Worked on BERT-based news classification, a LangChain + ChromaDB RAG chatbot, an
 <tr>
 <td align="center" valign="top">⚖️</td>
 <td valign="top">
-<b>Founder / Sole Developer</b> — CaseVision<br/>
+<b>Founder / Co-developer</b> — CaseVision<br/>
 <sub>2025 – Present</sub><br/>
-AI-powered legal research platform for Pakistani law — Flutter + FastAPI + Gemini + OCR + RAG, now heading toward Play Store deployment.
+AI-powered legal research platform for Pakistani law, developed with <a href="https://github.com/razaahmed1">Ahmed Raza</a> — Flutter + FastAPI + Gemini + OCR + RAG, now heading toward Play Store deployment.
 </td>
 </tr>
 <tr>
@@ -124,7 +124,7 @@ AI-powered legal research platform for Pakistani law — Flutter + FastAPI + Gem
     </td>
     <td valign="middle">
       <h3>⚖️ <a href="https://github.com/muzamilzamann/CaseVision">CaseVision</a></h3>
-      <p><b>AI-powered legal research assistant for Pakistani law.</b></p>
+       <p><b>AI-powered legal research assistant for Pakistani law.</b> Team project developed with <a href="https://github.com/razaahmed1">Ahmed Raza</a> (<a href="https://razaahmed1.github.io">portfolio</a>).</p>
       <p>Flutter mobile app with a FastAPI backend, Google Gemini for structured case analysis, OCR (pytesseract + pdf2image) for FIR/document processing in English and Urdu, plus LangChain and ChromaDB for retrieval-augmented search over case law.</p>
       <p>
         <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" />
